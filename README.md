@@ -1,54 +1,54 @@
 <div align="center">
 
-# 👋 Hi, I'm Ankit Kumar
+# Ankit Kumar
 
-**Student. Developer. Builder.**
+### I build products people can actually use — not demos.
 
-B.Tech CSE student at Government Engineering College Bharatpur, India.
-I build clean interfaces and products people can actually use.
+**Frontend developer · Android app creator · B.Tech CSE, GEC Bharatpur, India**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ankit-portfolio-brown.vercel.app)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Live-111111?style=for-the-badge)](https://ankit-portfolio-brown.vercel.app)
+[![ReelVault](https://img.shields.io/badge/📌_ReelVault-Download_APK-7B2D26?style=for-the-badge)](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0)
 [![GitHub](https://img.shields.io/badge/GitHub-ankitkumartakhar02-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ankitkumartakhar02)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## What I build
 
-### 📌 [ReelVault](https://github.com/ankitkumartakhar02/reelvault-releases)
-Never lose a useful reel again. Paste an Instagram reel link — ReelVault analyses it
-automatically with Gemini AI and saves all points, exact links and screenshots in an
-organised library. Separate library for every user, cloud sync, 36 MB APK.
-**[⬇️ Download APK v1.0.0](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0)** · Submitted to Orion Store
+| | |
+|---|---|
+| 📱 **Mobile apps** | Real Android apps, tested on a real phone and shipped as installable APKs |
+| 🤖 **AI products** | Gemini-powered analysis that turns saved content into organised knowledge |
+| 🌐 **Web interfaces** | Production ReactJS frontends with clean API integration |
 
-### 🏋️ [Push-Up Coach](https://github.com/ankitkumartakhar02/push-up-coach)
-Native Android app that counts push-ups through the camera with 33-point body tracking,
-voice form corrections, records and a full training report.
+## ⭐ Featured work
 
-### 🌐 [Portfolio Website](https://ankit-portfolio-brown.vercel.app)
-J.A.R.V.I.S. HUD-style portfolio with smooth animation and 4K backgrounds.
-Source: [ankit-portfolio](https://github.com/ankitkumartakhar02/ankit-portfolio)
+| Project | What it does | Get it |
+|---|---|---|
+| **📌 ReelVault** | Paste an Instagram reel link — it analyses the reel automatically and saves all points, exact links and screenshots in an organised library. Separate library per user, cloud sync. | [⬇️ APK v1.0.0](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0) · Submitted to Orion Store |
+| **🏋️ Push-Up Coach** | Native Android app: camera tracks 33 body points, counts clean reps, corrects form by voice, full training report — all on-device. | [⬇️ APK](https://github.com/ankitkumartakhar02/push-up-coach/releases/tag/V1.0) · [Code](https://github.com/ankitkumartakhar02/push-up-coach) |
+| **🌐 Portfolio** | J.A.R.V.I.S. HUD-style site — smooth animation, 4K backgrounds, live colour palettes. | [Live site](https://ankit-portfolio-brown.vercel.app) · [Code](https://github.com/ankitkumartakhar02/ankit-portfolio) |
 
-## 🛠️ Tech Stack
+## 🛠️ Tech stack
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+| Area | Tools |
+|---|---|
+| **Mobile** | React Native · Expo · Kotlin (native Android) · MediaPipe |
+| **Frontend** | ReactJS · TypeScript · JavaScript · HTML5 · CSS3 |
+| **Backend & Auth** | Appwrite · Clerk · REST APIs · Axios |
+| **AI & Email** | Google Gemini · Resend |
+| **Tools** | Git · GitHub · Vercel · EAS Build |
 
-**Also:** REST APIs · Axios · Expo · Clerk · Appwrite · Gemini AI · Resend · Vercel
+## 💼 Journey so far
 
-## 💼 Experience
-
-- **Frontend SDE Intern** — BeanByte Softwares Private Limited, Jaipur
-  PetroByte project in ReactJS: RESTful API integration with Axios, DTOs and validation schemas.
-- **B.Tech Computer Science and Engineering** — Government Engineering College Bharatpur
+- **2026 — ReelVault** · Creator & Developer — AI reel-analysis app, public APK release, submitted to Orion Store
+- **2026 — Push-Up Coach** · Creator & Developer — native camera-tracking fitness app
+- **Frontend SDE Intern** · BeanByte Softwares, Jaipur — PetroByte project in ReactJS, REST APIs with Axios, DTOs and validation schemas
+- **B.Tech Computer Science & Engineering** · Government Engineering College Bharatpur
 
 ## 📫 Connect
 
-- 🌐 Portfolio: https://ankit-portfolio-brown.vercel.app
-- 💻 GitHub: https://github.com/ankitkumartakhar02
+🌐 [ankit-portfolio-brown.vercel.app](https://ankit-portfolio-brown.vercel.app) · 💻 [github.com/ankitkumartakhar02](https://github.com/ankitkumartakhar02)
+
+<div align="center"><sub>Student. Developer. Builder.</sub></div>
